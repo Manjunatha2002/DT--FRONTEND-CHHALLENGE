@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DeepTech Interactive Journey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Journey</h2>
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Search..."
+    />
+
+    <ul id="nav-list"></ul>
+
+    <button id="themeToggle">🌙 Toggle Theme</button>
+  </aside>
+
+  <!-- Main -->
+  <main class="content">
+    <h1 id="section-title"></h1>
+
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <div id="card-container"></div>
+  </main>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal">×</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
